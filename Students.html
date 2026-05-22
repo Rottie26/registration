@@ -1,0 +1,68 @@
+##	<!DOCTYPE html>
+<html>
+<head>
+	<title>Student Registration Form </title>
+</head>
+
+ <body>		
+	<center>
+	<h2>Student Registration Form</h2>
+	<form>
+	
+##	<!--Textboxes-->
+		<label>Fullname <label> <br>
+			<input type= "text" name="Fullname"> <br><br>
+		
+		<label>Email:</label> <br>
+			<input type="email" name="email"> <br><br>
+		
+		<label>Password:</label> <br>
+			<input type= "password" name="password"> <br><br>
+
+		<label>Phonenumber:</label> <br>
+			<input type= "tel" name="phone"> <br><br>
+		
+##	<!-- Radio Buttons -->
+		<label>Gender:</label><br>
+		
+			<input type="radio" name="gender" value="male">male
+			<input type="radio" name="gender" value="female">female
+			<input type="radio" name="gender" value="other">other		
+		<br><br>
+		
+##	<!--Date-->		
+		<label>Date of Birth:</label> <br>
+		<input type="date" name="dob"> <br><br>
+		
+##	<!-- Combo box-->
+		<label>Department:</label> <br>
+		<select name="department">
+			<option>BIS </option>
+			<option>IB </option>
+			<option>HMT </option>
+			<option>F&A </option>
+			<option>LSCM </option>
+		</select>
+		<br><br>
+
+## 	<!--Checkboxes-->
+		<label>Skills:</label><br>
+			<input type="checkbox" name="skills" value="HTML">HTML
+			<input type="checkbox" name="skills" value="Accounting">Accounting
+			<input type="checkbox" name="skills" value="Finance">Finance
+			<input type="checkbox" name="skills" value="Data science"> Data science
+		<br><br>
+
+## 	<!--Text Area-->
+			<label>Address:</label> <br>
+			<textarea name= "address" rows="4" cols="30"> </textarea>
+		<br><br>
+		
+## 	<!--Buttons-->
+		<input type="submit" value="Register">
+		<input type="reset" value="clear">
+		
+	</form>
+	</center>
+</body>
+</html>
